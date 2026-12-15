@@ -1892,6 +1892,69 @@
   :base0E "#00acc1"
   :base0F "#0097a7")
 
+;; Scheme: kanagawa-wave
+;; Scheme author: Tommaso Laurenzi (https://github.com/rebelot)
+
+(define-base16-color-theme "kanagawa-wave"
+  :base00 "#1f1f28"
+  :base01 "#2A2A37"
+  :base02 "#223249"
+  :base03 "#727169"
+  :base04 "#C8C093"
+  :base05 "#DCD7BA"
+  :base06 "#938AA9"
+  :base07 "#363646"
+  :base08 "#C34043"
+  :base09 "#FFA066"
+  :base0A "#DCA561"
+  :base0B "#98BB6C"
+  :base0C "#7FB4CA"
+  :base0D "#7E9CD8"
+  :base0E "#957FB8"
+  :base0F "#D27E99")
+
+;; Scheme: kanagawa-dragon
+;; Scheme author: Tommaso Laurenzi (https://github.com/rebelot)
+
+(define-base16-color-theme "kanagawa-dragon"
+  :base00 "#181616"
+  :base01 "#0d0c0c"
+  :base02 "#2d4f67"
+  :base03 "#a6a69c"
+  :base04 "#7fb4ca"
+  :base05 "#c5c9c5"
+  :base06 "#938aa9"
+  :base07 "#c5c9c5"
+  :base08 "#c4746e"
+  :base09 "#e46876"
+  :base0A "#c4b28a"
+  :base0B "#8a9a7b"
+  :base0C "#8ea4a2"
+  :base0D "#8ba4b0"
+  :base0E "#a292a3"
+  :base0F "#7aa89f")
+
+;; Scheme: kanagawa-lotus
+;; Scheme author: Tommaso Laurenzi (https://github.com/rebelot)
+
+(define-base16-color-theme "kanagawa-lotus"
+  :base00 "#f2ecbc"
+  :base01 "#e7dba0"
+  :base02 "#c9cbd1"
+  :base03 "#8a8980"
+  :base04 "#43436c"
+  :base05 "#545464"
+  :base06 "#766b90"
+  :base07 "#e4d794"
+  :base08 "#c84053"
+  :base09 "#cc6d00"
+  :base0A "#de9800"
+  :base0B "#6f894e"
+  :base0C "#6693bf"
+  :base0D "#4d699b"
+  :base0E "#624c83"
+  :base0F "#b35b79")
+    
 ;; Scheme: kimber
 ;; Scheme author: Mishka Nguyen (https://github.com/akhsiM)
 
